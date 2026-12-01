@@ -1,0 +1,7 @@
+If:
+  PathExclude: .*\.c$
+CompileFlags:
+  Compiler: /opt/homebrew/opt/llvm/bin/clang++
+  Add:
+    - -std=gnu++26
+    - -D_LIBCPP_DISABLE_AVAILABILITY
